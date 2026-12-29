@@ -1,22 +1,25 @@
 # Olá, eu sou o Henrique Duarte 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas na FATECSP** (2º Semestre).
-Focado em construir uma base sólida em **Desenvolvimento Backend e Cultura DevOps**.
+Estudo Análise e Desenvolvimento de Sistemas na Fatec SP e quero trabalhar com backend.
 
-### Tecnologias & Ferramentas
-* **Python:** Foco em Lógica, Algoritmos de Busca/Ordenação, Recursividade e Manipulação de Arquivos (Lib OS).
-* **Java:** Programação Orientada a Objetos (POO).
-* **C:** Fundamentos de computação e gerenciamento de memória.
-* **Ambiente:** Ubuntu Linux (Terminal, Shell Scripting), Git/GitHub e SQL.
+Ainda tô no começo e prefiro mostrar o que eu realmente fiz do que uma parede de ícones de tecnologia. Então por enquanto é pouco, mas é meu :)
 
-### Estudos Atuais
-* **FATECSP:** Análise de Algoritmos e Engenharia de Software.
-* **Harvard CS50x:** Ciência da Computação.
-* **MOOC.fi (U. Helsinki):** Programação Orientada a Objetos com Java.
+### 🔨 Agora
+
+Fazendo o CS50x, de Harvard, e começando em C. O repositório é privado porque o curso pede pra não divulgar as soluções.
+
+### 🧰 O que eu já usei
+
+Python, Git e Linux.
+
+### 🗺️ Próximos da fila
+
+Java e PostgreSQL.
+
+### 📂 Pra ver código
+
+**[fatec-1sem](https://github.com/henriquedmjr/fatec-1sem)**: meus exercícios de lógica e algoritmos em Python, do primeiro semestre. Tem coisa de iniciante ali, e é essa a graça: dá pra ver de onde eu saí.
 
 ---
 
-### Repositórios Principais
-* [**FATEC-2sem**](https://github.com/henriquedmjr/fatec-2sem) - Documentação e labs da graduação.
-* [**CS50x-2026**](https://github.com/henriquedmjr/CS50x-2026) - Fundamentos de computação em C.
-* [**MOOC-Java**](https://github.com/henriquedmjr/mooc-java) - Exercícios práticos de Java.
+Viu algo que dava pra fazer melhor? Aceito feedbacks e dicas :)
