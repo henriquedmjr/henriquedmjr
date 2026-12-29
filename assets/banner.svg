@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" role="img" aria-label="Henrique Duarte, backend development, São Paulo, Brazil">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:24px;fill:#e6edf3}
+.p{fill:#3fb950}.c{fill:#8b949e}.n{font-size:40px;font-weight:700}
+.l{opacity:0;animation:i .5s forwards}
+.k{fill:#3fb950;animation:b 1.1s steps(1) infinite}
+@keyframes i{to{opacity:1}}
+@keyframes b{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.k{animation:none}}
+</style>
+<rect x="1" y="1" width="838" height="288" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M1 44H839" stroke="#30363d" stroke-width="2"/>
+<circle cx="28" cy="23" r="7" fill="#ff5f56"/><circle cx="52" cy="23" r="7" fill="#ffbd2e"/><circle cx="76" cy="23" r="7" fill="#27c93f"/>
+<g class="l" style="animation-delay:.2s"><text x="32" y="88"><tspan class="p">$</tspan> whoami</text></g>
+<g class="l" style="animation-delay:.8s"><text x="32" y="136" class="n">Henrique Duarte</text></g>
+<g class="l" style="animation-delay:1.5s"><text x="32" y="188"><tspan class="p">$</tspan> cat about.txt</text></g>
+<g class="l" style="animation-delay:2.1s"><text x="32" y="224" class="c">Backend development | São Paulo, Brazil</text></g>
+<g class="l" style="animation-delay:2.7s"><text x="32" y="264" class="p">$</text><rect class="k" x="58" y="244" width="13" height="24"/></g>
+</svg>
